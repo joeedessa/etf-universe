@@ -114,6 +114,11 @@
 "source": "name",
 "asOf": null
 },
+"AAUD": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
+},
 "AAUS": {
 "category": "Broad equity",
 "source": "holdings",
@@ -1054,6 +1059,11 @@
 "source": "name",
 "asOf": null
 },
+"APFS": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
+},
 "APHG": {
 "category": "Single stock",
 "source": "name",
@@ -1098,6 +1108,11 @@
 "category": "Fixed income",
 "source": "holdings",
 "asOf": "2026-05-31"
+},
+"APNX": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
 },
 "APOC": {
 "category": "Derivative income",
@@ -1453,6 +1468,11 @@
 "category": "Broad equity",
 "source": "holdings",
 "asOf": "2026-06-30"
+},
+"ATHX": {
+"category": "Alternatives",
+"source": "name",
+"asOf": null
 },
 "ATMP": {
 "category": "Broad equity",
@@ -2388,6 +2408,11 @@
 "category": "Derivative income",
 "source": "name",
 "asOf": "2026-06-30"
+},
+"BGRD": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
 },
 "BGRN": {
 "category": "Fixed income",
@@ -3541,6 +3566,11 @@
 },
 "BWET": {
 "category": "Commodity",
+"source": "name",
+"asOf": null
+},
+"BWLB": {
+"category": "Broad equity",
 "source": "name",
 "asOf": null
 },
@@ -6113,6 +6143,11 @@
 "category": "Broad equity",
 "source": "holdings",
 "asOf": "2026-05-31"
+},
+"DMXU": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
 },
 "DNL": {
 "category": "Broad equity",
@@ -9039,6 +9074,11 @@
 "source": "holdings",
 "asOf": "2026-07-31"
 },
+"FMIG": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
+},
 "FMKT": {
 "category": "Broad equity",
 "source": "holdings",
@@ -10264,6 +10304,11 @@
 "source": "name",
 "asOf": null
 },
+"GLLD": {
+"category": "Commodity",
+"source": "name",
+"asOf": null
+},
 "GLNK": {
 "category": "Broad equity",
 "source": "name",
@@ -10528,6 +10573,11 @@
 "category": "Alternatives",
 "source": "name",
 "asOf": "2026-06-30"
+},
+"GQGG": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
 },
 "GQGU": {
 "category": "Broad equity",
@@ -12788,6 +12838,16 @@
 "category": "Dividend equity",
 "source": "holdings",
 "asOf": "2026-07-31"
+},
+"IQEL": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
+},
+"IQES": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
 },
 "IQHI": {
 "category": "Fixed income",
@@ -15189,6 +15249,11 @@
 "source": "name",
 "asOf": null
 },
+"LTEQ": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
+},
 "LTL": {
 "category": "Sector equity",
 "source": "name",
@@ -16979,6 +17044,11 @@
 "source": "holdings",
 "asOf": "2026-06-30"
 },
+"NJPN": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
+},
 "NJUL": {
 "category": "Derivative income",
 "source": "name",
@@ -18465,6 +18535,11 @@
 "asOf": null
 },
 "PGRO": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
+},
+"PGRW": {
 "category": "Broad equity",
 "source": "name",
 "asOf": null
@@ -26343,6 +26418,11 @@
 "category": "Broad equity",
 "source": "holdings",
 "asOf": "2026-06-30"
+},
+"VVPL": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
 },
 "VWO": {
 "category": "Broad equity",
