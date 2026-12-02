@@ -6055,7 +6055,7 @@
 "asOf": "2026-07-31"
 },
 "DJP": {
-"category": "Commodity",
+"category": "Broad equity",
 "source": "name",
 "asOf": null
 },
@@ -9155,7 +9155,7 @@
 "asOf": "2026-07-31"
 },
 "FNGD": {
-"category": "Broad equity",
+"category": "Sector equity",
 "source": "name",
 "asOf": null
 },
@@ -9165,7 +9165,7 @@
 "asOf": "2026-07-31"
 },
 "FNGO": {
-"category": "Single stock",
+"category": "Sector equity",
 "source": "name",
 "asOf": null
 },
@@ -10265,7 +10265,7 @@
 "asOf": null
 },
 "GLDI": {
-"category": "Derivative income",
+"category": "Broad equity",
 "source": "name",
 "asOf": null
 },
@@ -15955,7 +15955,7 @@
 "asOf": "2026-05-31"
 },
 "MLPB": {
-"category": "Sector equity",
+"category": "Broad equity",
 "source": "name",
 "asOf": null
 },
@@ -18460,7 +18460,7 @@
 "asOf": "2026-05-31"
 },
 "PFFL": {
-"category": "Fixed income",
+"category": "Broad equity",
 "source": "name",
 "asOf": null
 },
@@ -22100,7 +22100,7 @@
 "asOf": null
 },
 "SLVO": {
-"category": "Derivative income",
+"category": "Broad equity",
 "source": "name",
 "asOf": null
 },
@@ -22225,7 +22225,7 @@
 "asOf": "2026-06-30"
 },
 "SMHB": {
-"category": "Dividend equity",
+"category": "Broad equity",
 "source": "name",
 "asOf": null
 },
@@ -25490,7 +25490,7 @@
 "asOf": null
 },
 "USOI": {
-"category": "Derivative income",
+"category": "Broad equity",
 "source": "name",
 "asOf": null
 },
@@ -26445,12 +26445,12 @@
 "asOf": "2026-07-31"
 },
 "VXX": {
-"category": "Alternatives",
+"category": "Broad equity",
 "source": "name",
 "asOf": null
 },
 "VXZ": {
-"category": "Alternatives",
+"category": "Broad equity",
 "source": "name",
 "asOf": null
 },
