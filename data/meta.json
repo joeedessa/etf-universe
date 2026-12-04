@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-02T23:07:30Z",
-  "priceAsOf": "12/1/2026 7:59:00 PM",
+  "generated": "2026-12-04T02:22:02Z",
+  "priceAsOf": "12/2/2026 7:59:00 PM",
   "source": "Nasdaq ETF screener (public endpoint)",
-  "count": 5517,
+  "count": 5518,
   "derived": [
     "issuer",
     "category",
@@ -84,11 +84,11 @@
     "ARK": 13,
     "F/m": 13,
     "MFS": 13,
+    "REX": 13,
     "Spinnaker": 13,
     "Tema": 13,
     "Federated Hermes": 12,
     "Matthews": 12,
-    "REX": 12,
     "TCW": 12,
     "Volatility Shares": 12,
     "Bitwise": 11,
@@ -532,7 +532,7 @@
     "Sector equity": 586,
     "Derivative income": 551,
     "Single stock": 541,
-    "Dividend equity": 273,
+    "Dividend equity": 274,
     "Crypto": 135,
     "Alternatives": 100,
     "Commodity": 96,
@@ -541,15 +541,15 @@
     "Currency": 25
   },
   "regions": {
-    "US": 4611,
+    "US": 4612,
     "Developed ex-US": 367,
     "Emerging markets": 281,
     "Global": 258
   },
-  "inceptionKnown": 5514,
+  "inceptionKnown": 5515,
   "inceptionSource": "First trading day, from the Nasdaq chart endpoint",
   "oldestFund": "1993",
-  "launchedThisYear": 999,
+  "launchedThisYear": 1000,
   "expenseKnown": 4409,
   "expenseSource": "SEC prospectus risk/return summary XBRL",
   "expenseQuarters": [
@@ -566,10 +566,10 @@
   "holdingsKnown": 4176,
   "holdingsSource": "SEC Form N-PORT 2026q3",
   "holdingsAsOf": "2026-07-31",
-  "newCount": 57,
+  "newCount": 52,
   "newWindowDays": 90,
   "categorySource": {
-    "name": 2719,
+    "name": 2720,
     "holdings": 2798
   },
   "reclassified": 260,
