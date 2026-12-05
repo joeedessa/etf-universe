@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T02:22:02Z",
-  "priceAsOf": "12/2/2026 7:59:00 PM",
+  "generated": "2026-12-05T09:34:56Z",
+  "priceAsOf": "12/4/2026 7:59:00 PM",
   "source": "Nasdaq ETF screener (public endpoint)",
-  "count": 5518,
+  "count": 5515,
   "derived": [
     "issuer",
     "category",
@@ -35,7 +35,7 @@
     "Franklin": 67,
     "YieldMax": 58,
     "Roundhill": 53,
-    "Amplify": 48,
+    "Amplify": 47,
     "Goldman Sachs": 47,
     "Northern": 47,
     "AIM": 44,
@@ -82,11 +82,11 @@
     "Alpha Architect": 14,
     "Neuberger": 14,
     "ARK": 13,
-    "F/m": 13,
     "MFS": 13,
     "REX": 13,
     "Spinnaker": 13,
     "Tema": 13,
+    "F/m": 12,
     "Federated Hermes": 12,
     "Matthews": 12,
     "TCW": 12,
@@ -185,7 +185,6 @@
     "RJ": 4,
     "SMART": 4,
     "Timothy Plan": 4,
-    "USCF": 4,
     "Unlimited": 4,
     "WBI": 4,
     "21shares": 3,
@@ -222,6 +221,7 @@
     "Texas": 3,
     "Toews": 3,
     "Trus": 3,
+    "USCF": 3,
     "UltraPro": 3,
     "Vident": 3,
     "Voya": 3,
@@ -527,12 +527,12 @@
     "m+": 1
   },
   "categories": {
-    "Broad equity": 2086,
-    "Fixed income": 985,
+    "Broad equity": 2085,
+    "Fixed income": 984,
     "Sector equity": 586,
     "Derivative income": 551,
     "Single stock": 541,
-    "Dividend equity": 274,
+    "Dividend equity": 273,
     "Crypto": 135,
     "Alternatives": 100,
     "Commodity": 96,
@@ -541,12 +541,12 @@
     "Currency": 25
   },
   "regions": {
-    "US": 4612,
+    "US": 4609,
     "Developed ex-US": 367,
     "Emerging markets": 281,
     "Global": 258
   },
-  "inceptionKnown": 5515,
+  "inceptionKnown": 5512,
   "inceptionSource": "First trading day, from the Nasdaq chart endpoint",
   "oldestFund": "1993",
   "launchedThisYear": 1000,
@@ -569,8 +569,8 @@
   "newCount": 52,
   "newWindowDays": 90,
   "categorySource": {
-    "name": 2720,
-    "holdings": 2798
+    "name": 2718,
+    "holdings": 2797
   },
   "reclassified": 260,
   "classifyThresholds": {
