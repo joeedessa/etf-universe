@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T12:09:54Z",
-  "priceAsOf": "12/7/2026 7:59:00 PM",
+  "generated": "2026-12-09T13:19:13Z",
+  "priceAsOf": "12/8/2026 7:59:00 PM",
   "source": "Nasdaq ETF screener (public endpoint)",
   "count": 5515,
   "derived": [
@@ -566,7 +566,7 @@
   "holdingsKnown": 4176,
   "holdingsSource": "SEC Form N-PORT 2026q3",
   "holdingsAsOf": "2026-07-31",
-  "newCount": 52,
+  "newCount": 48,
   "newWindowDays": 90,
   "categorySource": {
     "name": 2718,
