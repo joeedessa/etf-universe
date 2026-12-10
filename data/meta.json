@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T13:19:13Z",
-  "priceAsOf": "12/8/2026 7:59:00 PM",
+  "generated": "2026-12-10T15:45:15Z",
+  "priceAsOf": "12/9/2026 7:59:00 PM",
   "source": "Nasdaq ETF screener (public endpoint)",
-  "count": 5515,
+  "count": 5514,
   "derived": [
     "issuer",
     "category",
@@ -17,7 +17,7 @@
     "Invesco": 246,
     "Corgi": 186,
     "Innovator": 179,
-    "SPDR": 177,
+    "SPDR": 175,
     "ProShares": 153,
     "Direxion": 134,
     "Global X": 112,
@@ -517,6 +517,7 @@
     "Wasatch": 1,
     "Wayfinder": 1,
     "WealthTrust": 1,
+    "Wermers": 1,
     "Western": 1,
     "Worth": 1,
     "X-Square": 1,
@@ -527,8 +528,8 @@
     "m+": 1
   },
   "categories": {
-    "Broad equity": 2085,
-    "Fixed income": 984,
+    "Broad equity": 2086,
+    "Fixed income": 982,
     "Sector equity": 586,
     "Derivative income": 551,
     "Single stock": 541,
@@ -541,16 +542,16 @@
     "Currency": 25
   },
   "regions": {
-    "US": 4609,
+    "US": 4608,
     "Developed ex-US": 367,
     "Emerging markets": 281,
     "Global": 258
   },
-  "inceptionKnown": 5512,
+  "inceptionKnown": 5511,
   "inceptionSource": "First trading day, from the Nasdaq chart endpoint",
   "oldestFund": "1993",
-  "launchedThisYear": 1000,
-  "expenseKnown": 4409,
+  "launchedThisYear": 1001,
+  "expenseKnown": 4407,
   "expenseSource": "SEC prospectus risk/return summary XBRL",
   "expenseQuarters": [
     "2025q1",
@@ -566,11 +567,11 @@
   "holdingsKnown": 4176,
   "holdingsSource": "SEC Form N-PORT 2026q3",
   "holdingsAsOf": "2026-07-31",
-  "newCount": 48,
+  "newCount": 39,
   "newWindowDays": 90,
   "categorySource": {
-    "name": 2718,
-    "holdings": 2797
+    "name": 2719,
+    "holdings": 2795
   },
   "reclassified": 260,
   "classifyThresholds": {

@@ -26729,6 +26729,11 @@
 "source": "holdings",
 "asOf": "2026-06-30"
 },
+"WQLC": {
+"category": "Broad equity",
+"source": "name",
+"asOf": null
+},
 "WQTM": {
 "category": "Broad equity",
 "source": "holdings",
