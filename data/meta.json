@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T15:45:15Z",
-  "priceAsOf": "12/9/2026 7:59:00 PM",
+  "generated": "2026-12-11T16:55:47Z",
+  "priceAsOf": "12/10/2026 7:59:00 PM",
   "source": "Nasdaq ETF screener (public endpoint)",
-  "count": 5514,
+  "count": 5513,
   "derived": [
     "issuer",
     "category",
@@ -117,7 +117,6 @@
     "UBS": 9,
     "Allspring": 8,
     "ETC": 8,
-    "Gabelli": 8,
     "Janus Henderson": 8,
     "Overlay": 8,
     "Tuttle": 8,
@@ -127,6 +126,7 @@
     "Brookstone": 7,
     "Cohen": 7,
     "EA": 7,
+    "Gabelli": 7,
     "Lazard": 7,
     "MicroSectors": 7,
     "Monarch": 7,
@@ -529,7 +529,7 @@
   },
   "categories": {
     "Broad equity": 2086,
-    "Fixed income": 982,
+    "Fixed income": 981,
     "Sector equity": 586,
     "Derivative income": 551,
     "Single stock": 541,
@@ -542,16 +542,16 @@
     "Currency": 25
   },
   "regions": {
-    "US": 4608,
+    "US": 4607,
     "Developed ex-US": 367,
     "Emerging markets": 281,
     "Global": 258
   },
-  "inceptionKnown": 5511,
+  "inceptionKnown": 5510,
   "inceptionSource": "First trading day, from the Nasdaq chart endpoint",
   "oldestFund": "1993",
   "launchedThisYear": 1001,
-  "expenseKnown": 4407,
+  "expenseKnown": 4406,
   "expenseSource": "SEC prospectus risk/return summary XBRL",
   "expenseQuarters": [
     "2025q1",
@@ -567,13 +567,13 @@
   "holdingsKnown": 4176,
   "holdingsSource": "SEC Form N-PORT 2026q3",
   "holdingsAsOf": "2026-07-31",
-  "newCount": 39,
+  "newCount": 38,
   "newWindowDays": 90,
   "categorySource": {
     "name": 2719,
-    "holdings": 2795
+    "holdings": 2794
   },
-  "reclassified": 260,
+  "reclassified": 259,
   "classifyThresholds": {
     "mix": 10.0,
     "mixLeave": 7.0,
